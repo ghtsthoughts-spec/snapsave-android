@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapSave 개인정보처리방침 / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --sky: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 60px;
+    }
+    a { color: var(--sky); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .back { font-size: 13.5px; display: inline-block; margin-bottom: 18px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 24px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    h2 { margin: 22px 0 8px; font-size: 16.5px; color: #e2e8f0; }
+    h2:first-child { margin-top: 0; }
+    p, li { color: #cbd5e1; font-size: 14px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    code {
+      background: #0f172a;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 12.5px;
+      color: #67e8f9;
+    }
+    .meta { color: var(--muted); font-size: 13px; margin: 0 0 18px; }
+    footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="./">← SnapSave 홈으로</a>
+
+    <section class="card">
+      <h1>SnapSave 개인정보처리방침</h1>
+      <p class="meta">시행일: 2026년 12월 26일 · 적용 대상: SnapSave Chrome 확장 프로그램 &amp; SnapSave Android 앱</p>
+
+      <h2>1. 수집하는 개인정보</h2>
+      <p>SnapSave는 <strong>어떠한 개인정보도 수집, 저장, 판매, 외부 전송하지 않습니다.</strong></p>
+      <ul>
+        <li>계정 정보, 비밀번호, 쿠키, 방문 기록, 다운로드 이력을 외부 서버로 전송하지 않습니다.</li>
+        <li>광고 SDK, 분석 도구(Google Analytics 등), 추적 스크립트를 포함하지 않습니다.</li>
+      </ul>
+
+      <h2>2. 로컬 처리 및 외부 요청 안내</h2>
+      <ul>
+        <li><strong>100% 로컬 처리:</strong> 미디어 URL 추출, 파일 저장, ZIP 압축은 모두 사용자의 브라우저 또는 스마트폰 내부에서만 실행됩니다.</li>
+        <li><strong>설정 저장:</strong> 사용자 환경설정은 브라우저의 <code>chrome.storage.sync</code> 또는 기기 내부 <code>SharedPreferences</code>에만 저장됩니다.</li>
+        <li><strong>공개 미디어 조회(선택):</strong> X(트위터) 링크를 직접 붙여넣거나 공유했을 때, 또는 캐시에 없는 X 영상을 저장할 때에 한해 공개 API(<code>https://api.fxtwitter.com</code>)로 <strong>숫자 트윗 ID만</strong> 조회합니다. 쿠키·토큰·개인 식별자는 전송되지 않습니다.</li>
+        <li><strong>업데이트 확인(Android):</strong> 사용자가 [업데이트 확인] 버튼을 직접 눌렀을 때만 GitHub Releases API를 조회합니다.</li>
+      </ul>
+
+      <h2>3. 권한 사용 목적 (Chrome 확장 프로그램)</h2>
+      <ul>
+        <li><code>downloads</code>: 사용자가 클릭한 사진·영상·GIF·ZIP 파일을 다운로드 폴더에 저장하기 위해 사용합니다.</li>
+        <li><code>storage</code>: 버튼 표시 여부, 폴더 정리, 파일명 형식 등 사용자 설정을 기억하기 위해 사용합니다.</li>
+        <li><code>activeTab</code>: 팝업의 [현재 탭] 화면에서 현재 열려 있는 SNS 페이지의 감지 미디어를 표시하기 위해 사용합니다.</li>
+        <li>사이트 권한 (<code>x.com</code>, <code>twitter.com</code>, <code>instagram.com</code>, <code>threads.net</code>, <code>threads.com</code> 및 관련 미디어 CDN): 저장 버튼 표시 및 로컬 ZIP 묶음 생성을 위해 사용합니다. 유튜브 권한은 포함하지 않습니다.</li>
+      </ul>
+
+      <h2>4. 문의</h2>
+      <p>
+        개인정보처리방침 관련 문의나 버그 제보는
+        <a href="https://github.com/ghtsthoughts-spec/snapsave-android/issues" target="_blank" rel="noopener">GitHub Issues</a>로 남겨주세요.
+      </p>
+    </section>
+
+    <section class="card" lang="en">
+      <h1>Privacy Policy (English)</h1>
+      <p class="meta">Effective Date: December 26, 2026 · Scope: SnapSave Chrome Extension &amp; SnapSave Android App</p>
+
+      <h2>1. Data Collection</h2>
+      <p>SnapSave does <strong>not</strong> collect, store, sell, or transmit any personal information, credentials, cookies, browsing history, or download history to any developer-owned server. There are no ads, analytics, or tracking SDKs.</p>
+
+      <h2>2. Local Processing &amp; Limited Network Requests</h2>
+      <ul>
+        <li><strong>Local Processing:</strong> Media URL parsing, saving, and ZIP archive creation run locally inside your browser or Android device.</li>
+        <li><strong>Preferences:</strong> Settings are stored solely in <code>chrome.storage.sync</code> (extension) or local <code>SharedPreferences</code> (Android).</li>
+        <li><strong>Public Tweet Resolution:</strong> Only when you explicitly paste/share an X link or click save on an uncached X video stream, SnapSave queries the public <code>https://api.fxtwitter.com</code> endpoint using only the numeric tweet ID — no cookies or user identifiers are sent.</li>
+        <li><strong>Optional Update Check (Android):</strong> GitHub Releases API is queried only when the user manually taps "Check Update".</li>
+      </ul>
+
+      <h2>3. Chrome Extension Permissions</h2>
+      <ul>
+        <li><code>downloads</code>: Save user-requested photos, videos, GIFs, and ZIP files to the Downloads folder.</li>
+        <li><code>storage</code>: Persist user UI and filename format preferences.</li>
+        <li><code>activeTab</code>: Show media detected on the active X, Instagram, or Threads tab inside the popup.</li>
+        <li>Host permissions (<code>x.com</code>, <code>twitter.com</code>, <code>instagram.com</code>, <code>threads.net</code>, <code>threads.com</code>, and their media CDNs): Display download buttons and fetch media bytes locally for ZIP bundling. YouTube is intentionally excluded.</li>
+      </ul>
+
+      <h2>4. Contact</h2>
+      <p>
+        Questions or feedback can be submitted via
+        <a href="https://github.com/ghtsthoughts-spec/snapsave-android/issues" target="_blank" rel="noopener">GitHub Issues</a>.
+      </p>
+    </section>
+
+    <footer>© 2026 SnapSave · ghtsthoughts-spec</footer>
+  </div>
+</body>
+</html>
