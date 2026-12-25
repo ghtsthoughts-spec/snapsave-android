@@ -23,7 +23,7 @@
 ---
 
 ## 1. APK 설치하기 (Android)
-1. [GitHub Releases](https://github.com/ghtsthoughts-spec/snapsave-android/releases/latest)에서 최신 `SnapSave-v1.0.0.apk`를 내려받습니다.
+1. [GitHub Releases](https://github.com/ghtsthoughts-spec/snapsave-android/releases/latest)에서 최신 `SnapSave-v1.0.1.apk`를 내려받습니다.
 2. APK 파일을 눌러 설치합니다. (처음 설치 시 *"알 수 없는 앱 설치 허용"*을 1회 켜주세요.)
 3. X · 인스타그램 · 스레드 앱에서 게시물의 **공유** → **`SnapSave로 저장`**을 선택하면 바로 저장됩니다!
 
